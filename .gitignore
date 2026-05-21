@@ -13,3 +13,66 @@
 .externalNativeBuild
 .cxx
 local.properties
+# =============================================
+# ANDROID / KOTLIN - WeatherApp .gitignore
+# =============================================
+
+# ----- BUILD OUTPUT (auto-generated, never needed) -----
+build/
+app/build/
+**/build/
+
+# ----- LOCAL ANDROID SDK CONFIG (machine-specific) -----
+local.properties
+
+# ----- GRADLE CACHE & WRAPPER (auto-downloaded) -----
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# ----- ANDROID STUDIO IDE FILES -----
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/migrations.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
+*.DS_Store
+
+# ----- KOTLIN SESSION FILES -----
+.kotlin/
+**/.kotlin/
+
+# ----- SIGNING & SECRETS (NEVER upload these!) -----
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+apikeys.properties
+
+# ----- PROGUARD (generated mapping files) -----
+app/proguard-rules.pro
+**/mapping.txt
+**/seeds.txt
+**/usage.txt
+
+# ----- LINT & REPORTS -----
+build/reports/
+**/problems-report.html
+
+# ----- CAPTURES (Android Studio profiler outputs) -----
+captures/
+*.hprof
+
+# ----- SAMPLEDATA (optional local test data) -----
+app/sampledata/
+
+# ----- OS FILES -----
+.DS_Store
+Thumbs.db
+desktop.ini
